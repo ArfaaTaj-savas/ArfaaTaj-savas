@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">MD Arfaa Taj — SAVAS</title>
+  <desc id="desc">Dark cyan engineering identity with an abstract circuit-core motif and the motto Build. Secure. Automate.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#070e1a"/><stop offset="1" stop-color="#102b3e"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#0d526e"/><stop offset=".5" stop-color="#46e6ec"/><stop offset="1" stop-color="#0d526e"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#167c97" stop-opacity=".48"/><stop offset="1" stop-color="#0b1b29" stop-opacity="0"/></radialGradient>
+    <pattern id="mesh" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#4eb4cc" stroke-opacity=".09"/></pattern>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#24516a"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="url(#mesh)"/>
+  <ellipse cx="980" cy="158" rx="245" ry="150" fill="url(#glow)"/>
+  <path d="M27 65V28H112 M27 255V292H112 M1173 65V28H1088 M1173 255V292H1088" fill="none" stroke="#46e6ec" stroke-width="2" opacity=".85"/>
+  <path d="M790 28v40l42 42h34 M1172 95h-45l-32 32h-33 M1172 234h-45l-32-32h-33 M790 292v-40l42-42h34" stroke="#267e99" stroke-width="1.6" fill="none"/>
+  <g transform="translate(980 160)" fill="none">
+    <circle r="108" stroke="#26667a" stroke-width="1" stroke-dasharray="3 7"/>
+    <circle r="89" stroke="#27637a" stroke-width="1.5"/>
+    <circle r="89" stroke="#46e6ec" stroke-width="2.5" stroke-dasharray="106 453" transform="rotate(-80)"/>
+    <circle r="67" stroke="#3acbd5" stroke-opacity=".46" stroke-width="1"/>
+    <path d="M0 -56L49 -28V28L0 56L-49 28V-28Z" fill="#0d2638" stroke="#46e6ec" stroke-width="2"/>
+    <path d="M-27 -13 0 -29 27 -13 0 3Z M-27 -13v29L0 32 27 16v-29 M0 3v29" stroke="#6ef5f1" stroke-width="2.5" stroke-linejoin="round"/>
+    <g fill="#87ffff"><circle cx="-98" cy="0" r="3"/><circle cx="98" cy="0" r="3"/><circle cx="0" cy="-98" r="3"/><circle cx="0" cy="98" r="3"/></g>
+    <path d="M-118 0h18 M100 0h18 M0-118v18 M0 100v18" stroke="#46e6ec"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="66" y="53" width="35" height="3" rx="1.5" fill="#46e6ec"/>
+    <text x="115" y="59" fill="#9ad8e4" font-size="13" font-weight="700" letter-spacing="3">SAVAS / ENGINEERING PROFILE</text>
+    <text x="62" y="128" fill="#f1f8ff" font-size="58" font-weight="800" letter-spacing=".5">MD ARFAA TAJ</text>
+    <text x="66" y="164" fill="#46e6ec" font-size="23" font-weight="700" letter-spacing="2">BUILD. SECURE. AUTOMATE.</text>
+    <path d="M66 185H727" stroke="url(#line)" stroke-opacity=".65"/>
+    <text x="66" y="214" fill="#c1d9e6" font-size="18">Cybersecurity  /  Robotics  /  Cloud  /  Automation</text>
+    <rect x="66" y="244" width="350" height="32" rx="16" fill="#113644" stroke="#247f8d"/>
+    <circle cx="83" cy="260" r="4" fill="#75e6bb"/>
+    <text x="96" y="265" font-size="13" font-weight="700" letter-spacing=".4" fill="#d0f4f1">B.TECH IT · 2027 · OPEN TO OPPORTUNITIES</text>
+    <text x="980" y="288" font-size="12" text-anchor="middle" fill="#9ad8e4" letter-spacing="3">SECURE SYSTEMS</text>
+  </g>
+</svg>

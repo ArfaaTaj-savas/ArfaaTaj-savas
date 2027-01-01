@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70">
+  <rect width="1200" height="70" rx="12" fill="#0b1d2d"/>
+  <path d="M30 34h420l22 18h80 M1170 34H750l-22 18h-80" fill="none" stroke="#24677f" stroke-width="1.5"/>
+  <text x="600" y="40" font-family="Arial,sans-serif" text-anchor="middle" font-size="20" font-weight="700" letter-spacing="7" fill="#46e6ec">SAVAS</text>
+</svg>

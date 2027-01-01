@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 298" width="1100" height="298" role="img" aria-labelledby="title desc">
+  <title id="title">SAVAS engineering terminal</title>
+  <desc id="desc">Static profile lines with a gentle blinking command prompt.</desc>
+  <style>
+    .cursor { animation: breathe 1.6s steps(1,end) 3; }
+    @keyframes breathe { 0%,100% {opacity:1} 50% {opacity:.2} }
+    @media (prefers-reduced-motion: reduce) { .cursor {animation:none} }
+  </style>
+  <rect x="1" y="1" width="1098" height="296" rx="14" fill="#08121f" stroke="#24516a"/>
+  <path d="M15 1H1085Q1099 1 1099 15V42H1V15Q1 1 15 1" fill="#132a3a"/>
+  <circle cx="23" cy="21" r="5" fill="#f87171"/><circle cx="41" cy="21" r="5" fill="#fbbf24"/><circle cx="59" cy="21" r="5" fill="#4ade80"/>
+  <text x="550" y="26" text-anchor="middle" font-family="monospace" font-size="13" fill="#a8c7da">savas@engineering:~</text>
+  <g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17">
+    <text x="29" y="80" fill="#46e6ec">$ <tspan fill="#e3f5ff">whoami</tspan></text>
+    <text x="29" y="109" fill="#91b2c7">MD Arfaa Taj / SAVAS</text>
+    <text x="29" y="143" fill="#46e6ec">$ <tspan fill="#e3f5ff">cat engineering.focus</tspan></text>
+    <text x="29" y="170" fill="#d4e7f2">security  <tspan fill="#46e6ec">+</tspan>  robotics  <tspan fill="#46e6ec">+</tspan>  cloud  <tspan fill="#46e6ec">+</tspan>  automation</text>
+    <text x="29" y="207" fill="#46e6ec">$ <tspan fill="#e3f5ff">echo $CAREER_GOAL</tspan></text>
+    <text x="29" y="234" fill="#91b2c7">Build secure and intelligent systems.</text>
+    <text x="29" y="270" fill="#46e6ec">$</text><rect class="cursor" x="49" y="253" width="10" height="20" rx="1" fill="#46e6ec"/>
+  </g>
+  <path d="M780 65V272" stroke="#234557"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="807" y="87" fill="#86aabd" font-size="12" letter-spacing="2">PROFILE</text>
+    <text x="807" y="117" fill="#e3f5ff" font-size="19" font-weight="700">B.Tech IT</text>
+    <text x="807" y="143" fill="#a8c7da" font-size="15">LPU · Class of 2027</text>
+    <text x="807" y="183" fill="#86aabd" font-size="12" letter-spacing="2">AVAILABILITY</text>
+    <circle cx="813" cy="207" r="5" fill="#75e6bb"/>
+    <text x="827" y="212" fill="#a3f7d0" font-size="15" font-weight="700">Open to opportunities</text>
+    <text x="807" y="248" fill="#a8c7da" font-size="13">India</text>
+  </g>
+</svg>

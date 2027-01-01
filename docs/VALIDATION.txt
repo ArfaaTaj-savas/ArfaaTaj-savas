@@ -1,0 +1,36 @@
+SVG XML: assets/banner.svg
+SVG XML: assets/footer.svg
+SVG XML: assets/generated/snake-dark.svg
+SVG XML: assets/generated/snake-light.svg
+SVG XML: assets/projects/career-vault.svg
+SVG XML: assets/projects/robotics-ids.svg
+SVG XML: assets/projects/sentinellog.svg
+SVG XML: assets/projects/warehouse.svg
+SVG XML: assets/terminal.svg
+SVG XML: profile-3d-contrib/profile-night-green.svg
+JSON: certifications/credential.example.json
+JSON: certifications/credentials.json
+Local link: README.md -> assets/banner.svg
+Local link: README.md -> assets/terminal.svg
+Local link: README.md -> docs/projects.md#sentinellog
+Local link: README.md -> assets/projects/sentinellog.svg
+Local link: README.md -> docs/projects.md#robotic-intrusion-detection
+Local link: README.md -> assets/projects/robotics-ids.svg
+Local link: README.md -> docs/projects.md#career-vault
+Local link: README.md -> assets/projects/career-vault.svg
+Local link: README.md -> docs/projects.md#autonomous-warehouse-robot
+Local link: README.md -> assets/projects/warehouse.svg
+Local link: README.md -> assets/generated/snake-dark.svg
+Local link: README.md -> assets/generated/snake-light.svg
+Local link: README.md -> assets/generated/snake-light.svg
+Local link: README.md -> profile-3d-contrib/profile-night-green.svg
+Local link: README.md -> assets/footer.svg
+Local link: README.md -> docs/projects.md
+Local link: README.md -> certifications/README.md
+Local link: certifications/README.md -> credentials.json
+Local link: certifications/README.md -> credential.example.json
+Workflow YAML / structure / Bash syntax: profile-3d.yml
+Workflow YAML / structure / Bash syntax: snake.yml
+Generated output filenames match README paths
+Remote URLs, GitHub permissions and live Action execution not tested locally
+PASS: 34 local checks

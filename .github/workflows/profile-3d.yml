@@ -1,0 +1,37 @@
+name: 3D Contribution Calendar
+"on":
+  workflow_dispatch:
+  schedule:
+    - cron: "47 21 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: savas-profile-assets
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out default branch
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Generate 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit generated profile images
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s profile-3d-contrib/profile-night-green.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh 3D contribution calendar"
+            git pull --rebase
+            git push
+          fi
