@@ -1,0 +1,53 @@
+
+name: GitHub Profile Stats
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 0 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: savas-profile-assets
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Generate GitHub statistics
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=ArfaaTaj-savas&show_icons=true&theme=tokyonight&hide_border=true
+          path: assets/generated/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate top languages
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=ArfaaTaj-savas&layout=compact&theme=tokyonight&hide_border=true
+          path: assets/generated/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Commit generated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/generated/stats.svg assets/generated/top-langs.svg
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update GitHub profile statistics"
+            git pull --rebase
+            git push
+          fi
