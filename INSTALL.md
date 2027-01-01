@@ -1,64 +1,59 @@
-# Install SAVAS Profile V2.0
+# Install SAVAS Profile V3.0
 
-## Before you begin
-Your profile repository is `ArfaaTaj-savas/ArfaaTaj-savas`. It must remain public with README.md at its root. Back up your existing files and preserve any unrelated content you want to keep. No account password, PAT, hosting service or paid infrastructure is required for the supplied workflows.
+## Upgrade from V2.0 (recommended)
 
-## Option A — Git and VS Code (recommended)
-1. Extract the ZIP. Open a terminal in a working folder **outside** the extracted folder.
-2. Clone your existing profile repository (skip if you already have a current local clone):
+Your GitHub profile repository is `ArfaaTaj-savas/ArfaaTaj-savas`.
 
-   ```bash
-   git clone https://github.com/ArfaaTaj-savas/ArfaaTaj-savas.git
-   cd ArfaaTaj-savas
-   git pull --ff-only
-   ```
-
-3. Copy the **contents** of the extracted SAVAS-Profile-V2 folder into your clone, not the parent folder itself. Include the hidden `.github` folder. Do not replace or delete the clone's `.git` folder.
-4. Review existing workflows, especially any older snake/metrics workflows. Disable or remove obsolete duplicates only after confirming you don't need them. Back up prior README and assets if you want to preserve them. Confirm that README.md, assets/, and .github/workflows/ are directly in the repo root.
-5. Inspect the changes, then commit:
+1. Back up your current README and assets, and pull the latest default branch of your existing profile repository. 
+2. Extract the ZIP. Merge the **contents** of SAVAS-Profile-V3 into the root of the existing clone, including the hidden .github folder. Do not delete the existing folder contents or .git, and do not use a mirror/sync operation that removes files not present in the ZIP.
+3. The archive intentionally omits all generated contribution and statistics SVGs: your V2 snake and 3D calendar remain unchanged, and the new workflow creates the stats files. Keep other existing custom files.
+4. Review changes and commit them. On an existing default-branch clone:
 
    ```bash
    git status
    git diff
-   git add README.md INSTALL.md assets/ certifications/ docs/ scripts/ profile-3d-contrib/ .github/workflows/snake.yml .github/workflows/profile-3d.yml
-   git commit -m "Upgrade SAVAS GitHub profile to v2"
+   git add README.md INSTALL.md assets/ certifications/ docs/ scripts/ profile-3d-contrib/ .github/workflows/snake.yml .github/workflows/profile-3d.yml .github/workflows/github-stats.yml
+   git commit -m "Upgrade SAVAS GitHub profile to v3"
    git push
    ```
 
-   If your existing .gitignore does not contain the supplied rules, merge them manually and commit it. If your current branch does not track a remote, identify the intended default branch before pushing. Never force-push for this upgrade.
+   Merge .gitignore manually if you already have custom rules. Do not force-push.
+5. Open Actions → **GitHub Profile Stats** → Run workflow on the default branch. Wait for a successful run. This generates stats.svg and top-langs.svg. If you already have an older stats workflow, disable duplicate writers after reviewing them.
+6. Refresh your profile once both files appear under assets/generated/. The new local cards no longer depend on the public github-readme-stats Vercel endpoint. A public-statistics workflow uses the built-in GITHUB_TOKEN; no separate PAT or paid hosting is needed.
+7. The snake and 3D workflows continue updating as before; no rerun is necessary if their generated files are already present.
 
-## Option B — GitHub website
-1. Go to https://github.com/ArfaaTaj-savas/ArfaaTaj-savas.
-2. On the repository's default branch, upload the contents of the extracted folder using Add file → Upload files. Preserve subdirectories and check that the hidden .github/workflows files are included; if needed, use Create new file with the complete nested path and paste each file's contents.
-3. Commit the changes. Never upload the ZIP itself in place of its extracted files.
+### Fresh installation
 
-## Activate the two automations
-1. Open the repository's **Actions** tab. If workflows are disabled, enable them.
-2. In repository Settings → Actions → General, ensure the action policy permits the listed external actions and the workflow token can write repository contents. Each supplied workflow explicitly requests contents: write. Branch protection or rulesets may still disallow direct bot pushes; review these policies instead of weakening unrelated security controls.
-3. Select **Contribution Snake** → Run workflow → Run workflow (use default branch). Confirm green success.
-4. Select **3D Contribution Calendar** → Run workflow. Confirm green success.
-5. Refresh your GitHub profile. The three initial placeholders should be replaced with real contribution graphics on the default branch.
-6. The workflows then run daily (UTC). GitHub schedules can be delayed, and inactivity or repository policies can disable scheduled runs.
+Make a public repository named exactly like your username if needed. Add the package's contents to the root of its default branch. Run **Contribution Snake**, **3D Contribution Calendar**, and **GitHub Profile Stats** manually once, waiting for each to succeed. Generated images will not appear before their workflows create them. A local validation check treats these paths as expected workflow outputs, not pre-created files.
 
-Both workflows write only generated files and share a concurrency group to reduce simultaneous pushes. The built-in GITHUB_TOKEN is issued automatically by GitHub. Do not embed secrets in the README or workflows. Generated SVGs are committed to the default branch; a separate output branch or GitHub Pages deployment is unnecessary.
+### GitHub website alternative
+
+In the [profile repository](https://github.com/ArfaaTaj-savas/ArfaaTaj-savas), use Add file → Upload files. Upload the extracted files, preserving the directory structure. Use Create new file for the hidden .github/workflows paths if the browser upload skips them. Do not upload the ZIP itself. Make sure unrelated files and existing generated contribution SVGs are preserved.
+
+## Troubleshooting
+
+- If an Action fails, check its log first. The statistics workflow explicitly fails on API-fetch errors instead of committing an error card.
+- All three workflows use the same concurrency group to avoid conflicting updates and request repository contents write access. Repository action policies or branch rules may still block direct bot pushes. Review those policies without weakening unrelated security controls. 
+- If the stats workflow succeeds but cards do not update immediately, check the default branch paths and refresh the GitHub profile; GitHub caches images.
+- The streak graphic, profile views count and social badges are still external services. The profile views counter measures badge visits, not unique users. Statistics cards generated with GITHUB_TOKEN represent available public data and can differ from native contributions totals.
+- Schedules run daily in UTC and may be delayed or paused by GitHub.
 
 ## Customize
-- Edit README.md for your actual dates, availability, focus and profile links.
-- Replace project status or add repository URLs in docs/projects.md only when supported by your actual work. For status changes, update the matching SVG card label and README alt text.
-- Add public, verified records to certifications/credentials.json and certifications/README.md; use the example schema as a starting point. Keep professional exams distinct from training certificates.
-- The banner, terminal, footer and project cards are self-contained editable SVGs.
-- Optional stats cards and technology badges are external services. If an image stalls or fails, remove that image or wait for its service to recover.
 
-## Validation and troubleshooting
-From the extracted repository root, optionally install PyYAML and run:
+The mascot is an original transparent animated GIF. To regenerate it locally, install Pillow and run `python scripts/make_mascot.py`. All other core graphics are editable SVGs. Update project stages and credentials only when supported by actual work. No new qualification or achievement has been added.
+
+## Validation
+
+Run from the repository root:
 
 ```bash
-python -m pip install PyYAML
+python -m pip install PyYAML Pillow
 python scripts/validate.py
 ```
 
-If an Actions run fails, inspect the failed step. Check the default branch checkout, token permissions, branch rules, and upstream action availability. Re-run after fixing the cause. For a 3D API resource limit, try lowering the action's MAX_REPOS environment variable. Confirm the files listed in README.md exist on your default branch.
+The package was checked locally; it has not been pushed to GitHub and its new stats workflow has not been executed on GitHub. Third-party action version tags are mutable: review upstream dependencies and pin trusted full commit SHAs if stricter supply-chain controls are required.
 
-The starter archive was checked locally; it was not uploaded to your GitHub account and the real generation jobs were not executed. Action version tags are mutable; for stricter supply-chain controls review upstream changes and pin trusted full commit SHAs. The current workflow implementations follow the documented interfaces of:
+References:
 - https://github.com/Platane/snk
 - https://github.com/yoshi389111/github-profile-3d-contrib
+- https://github.com/stats-organization/github-readme-stats-action

@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="assets/banner.svg" alt="MD Arfaa Taj — SAVAS | Build. Secure. Automate." width="100%"/>
   <br/>
@@ -6,17 +5,12 @@
   <a href="https://linkedin.com/in/md-arfaa-taj-6b4089256"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-10283D?style=for-the-badge&logo=linkedin&logoColor=46E6EC"/></a>
   <a href="https://builder.aws.com/community/@savas009"><img alt="AWS Builder Center" src="https://img.shields.io/badge/AWS_Builder-10283D?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900"/></a>
   <a href="mailto:arfaataj009@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-10283D?style=for-the-badge&logo=gmail&logoColor=46E6EC"/></a>
-
   <br/><br/>
-
   <img alt="Open to internships and graduate roles" src="https://img.shields.io/badge/Open_to_work-Internships_%26_Graduate_Roles-178A74?style=flat-square"/>
   <img alt="Graduation 2027" src="https://img.shields.io/badge/Graduation-2027-126B86?style=flat-square"/>
   <img alt="India" src="https://img.shields.io/badge/Location-India-126B86?style=flat-square"/>
-
   <br/><br/>
-
-  <img src="https://komarev.com/ghpvc/?username=ArfaaTaj-savas&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge" alt="Profile Views"/>
-
+  <img align="middle" src="https://komarev.com/ghpvc/?username=ArfaaTaj-savas&amp;label=PROFILE+VIEWS&amp;color=0891b2&amp;style=for-the-badge" alt="Profile Views"/> <img align="middle" src="assets/savas-bot.gif" width="86" alt="Animated cyan SAVAS robot waving"/>
 </div>
 
 ## About me
@@ -90,20 +84,18 @@ An early-stage independent technology initiative exploring cybersecurity, roboti
   <img width="100%" src="profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar"/>
 </div>
 
-<sub>Contribution visualizations update through GitHub Actions. The initial graphics explicitly indicate that the first run is pending.</sub>
+<sub>Contribution visualizations are refreshed daily through GitHub Actions.</sub>
 
-<details>
-<summary>Additional GitHub analytics</summary>
+<details open>
+<summary><b>Additional GitHub analytics</b></summary>
 <br/>
-
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ArfaaTaj-savas&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight" alt="GitHub statistics"/>
-  <img width="48%" src="https://streak-stats.demolab.com?user=ArfaaTaj-savas&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak"/>
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArfaaTaj-savas&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Repository language usage"/>
+  <img width="48%" src="assets/generated/stats.svg" alt="GitHub statistics"/>
+  <img width="48%" src="assets/generated/top-langs.svg" alt="Repository language usage"/>
+  <br/><br/>
+  <img width="65%" src="https://streak-stats.demolab.com?user=ArfaaTaj-savas&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak"/>
 </div>
-
-<sub>Language usage is based on repository code, not a skill assessment. These optional widgets depend on external services.</sub>
-
+<sub>Statistics and language cards are generated daily from public GitHub data. Language usage is not a proficiency rating.</sub>
 </details>
 
 ---
@@ -112,6 +104,6 @@ An early-stage independent technology initiative exploring cybersecurity, roboti
   <strong>Build with purpose. Engineer with impact.</strong>
   <br/><br/>
   <a href="mailto:arfaataj009@gmail.com">Let's collaborate</a> · <a href="https://savas-web.vercel.app">Portfolio</a> · <a href="https://github.com/ArfaaTaj-savas">GitHub</a>
-  <br/><br/>
+  <br/>
   <img src="assets/footer.svg" alt="SAVAS" width="100%"/>
 </div>
