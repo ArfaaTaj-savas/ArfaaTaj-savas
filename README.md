@@ -55,7 +55,7 @@ Technologies I've worked with or am exploring; this is not a proficiency rating.
 | Area | Tools and languages |
 | :--- | :--- |
 | Programming | <img src="https://skillicons.dev/icons?i=py,c,cpp,java,bash&theme=dark" alt="Python, C, C++, Java, Bash"/> |
-| Robotics | <img src="https://skillicons.dev/icons?i=ros,arduino,raspberrypi,opencv&theme=dark" alt="ROS, Arduino, Raspberry Pi, OpenCV"/> |
+| Robotics | <img src="https://skillicons.dev/icons?i=ros,arduino,raspberrypi,opencv&theme=dark" alt="ROS, Arduino, Raspberry Pi, OpenCV"/>&nbsp;&nbsp;<img src="assets/icons/nvidia-isaac-sim.svg" width="48" height="48" alt="NVIDIA Isaac Sim"/> |
 | Infrastructure | <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github&theme=dark" alt="AWS, Docker, Linux, Git, GitHub"/> |
 | Web development | <img src="https://skillicons.dev/icons?i=nextjs,nodejs&theme=dark" alt="Next.js, Node.js"/> |
 | Automation | <img src="https://img.shields.io/badge/n8n-10283D?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n"/> <img src="https://img.shields.io/badge/Blue_Prism-10283D?style=flat-square" alt="Blue Prism"/> <img src="https://img.shields.io/badge/Automation_Anywhere-10283D?style=flat-square" alt="Automation Anywhere"/> |
